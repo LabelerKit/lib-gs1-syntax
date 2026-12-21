@@ -5,10 +5,10 @@
 //! the dictionary and regenerate.
 //!
 //! Source: GS1 Barcode Syntax Dictionary,
-//! bc3bff0 (2026-07-27 — 7 dictionary commits past release 2026-01-27).
+//! d8d212a (2026-12-16 — 10 dictionary commits past release 2026-01-27).
 //!
 //! The dictionary is Copyright (c) 2020-2021 BWIPP project, Copyright (c)
-//! 2020-2021 Zint Project, Copyright (c) 2021-2025 GS1 AISBL, and is licensed
+//! 2020-2021 Zint Project, Copyright (c) 2021-2026 GS1 AISBL, and is licensed
 //! under the Apache License 2.0; see `data/LICENSE.gs1-syntax-dictionary`.
 
 use crate::spec::{AiPattern, CharacterSet, Component, Entry, Linter};
@@ -18,7 +18,7 @@ use crate::spec::{AiPattern, CharacterSet, Component, Entry, Linter};
 /// A dated release name where the vendored file is one, and the upstream
 /// commit where it is a snapshot between releases — the field is whatever
 /// identifies the source, not a version number this crate invents.
-pub const RELEASE: &str = "bc3bff0 (2026-07-27 — 7 dictionary commits past release 2026-01-27)";
+pub const RELEASE: &str = "d8d212a (2026-12-16 — 10 dictionary commits past release 2026-01-27)";
 
 /// Every entry, in the dictionary's own order (lexical by AI).
 pub const ENTRIES: &[Entry] = &[
@@ -272,7 +272,7 @@ pub const ENTRIES: &[Entry] = &[
             &[AiPattern("8026")],
         ],
         excludes: &[],
-        title: "VARIANT",
+        title: "IVN",
     },
     Entry {
         first: "21",
@@ -304,9 +304,9 @@ pub const ENTRIES: &[Entry] = &[
             optional: false,
             linters: &[],
         }],
-        requires: &[&[AiPattern("01")]],
+        requires: &[&[AiPattern("01")], &[AiPattern("8006")]],
         excludes: &[],
-        title: "CPV",
+        title: "PVN",
     },
     Entry {
         first: "235",
@@ -4303,7 +4303,7 @@ pub const ENTRIES: &[Entry] = &[
         first: "8040",
         last: "8040",
         predefined_length: false,
-        digital_link_attribute: false,
+        digital_link_attribute: true,
         digital_link_key: None,
         components: &[Component {
             set: CharacterSet::Numeric,
@@ -4320,7 +4320,7 @@ pub const ENTRIES: &[Entry] = &[
         first: "8041",
         last: "8041",
         predefined_length: false,
-        digital_link_attribute: false,
+        digital_link_attribute: true,
         digital_link_key: None,
         components: &[Component {
             set: CharacterSet::Numeric,
@@ -4337,7 +4337,7 @@ pub const ENTRIES: &[Entry] = &[
         first: "8042",
         last: "8042",
         predefined_length: false,
-        digital_link_attribute: false,
+        digital_link_attribute: true,
         digital_link_key: None,
         components: &[Component {
             set: CharacterSet::Numeric,
@@ -4354,7 +4354,7 @@ pub const ENTRIES: &[Entry] = &[
         first: "8043",
         last: "8043",
         predefined_length: false,
-        digital_link_attribute: false,
+        digital_link_attribute: true,
         digital_link_key: None,
         components: &[
             Component {

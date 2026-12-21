@@ -1,8 +1,8 @@
 # Upstream sources this crate vendors or derives from.
 # Read by gs1-syntax-gen; checked in CI (dictionary.sha256).
 dictionary.repo = https://github.com/gs1/gs1-syntax-dictionary
-dictionary.commit = bc3bff068557702f236f81d9481772ace750db31
-dictionary.release = bc3bff0 (2026-07-27 — 7 dictionary commits past release 2026-01-27)
-dictionary.sha256 = 1ea02f4e3b81d3092e095987600e01c7fd55310f4da5181f5a070262ff6ffc94
+dictionary.commit = d8d212a56f1c11d50fdd1a43ed6bb5176f64554e
+dictionary.release = d8d212a (2026-12-16 — 10 dictionary commits past release 2026-01-27)
+dictionary.sha256 = a81651601962d3a7f919ee35ada76dc1d064c24a5f7279468495c712df730aea
 engine.repo = https://github.com/gs1/gs1-syntax-engine
 engine.commit = cf4fa41685edce435a994ffd51415c600a9099c6
